@@ -6,18 +6,32 @@
    in mainland China where jsdelivr / Google Fonts are unreliable.
    ========================================================= */
 
-/* Self-hosted subset (830 glyphs, ~230 KB) so Chinese pages open fast
-   in mainland China and the printed EPK renders identically everywhere.
-   Variable weights 100–900 in one file. */
+/* Self-hosted subset (830 glyphs) at three static weights — 400 / 700 / 800,
+   ~100 KB each — so the Chinese pages open fast in mainland China, need no
+   font CDN, and the printed EPK renders identically on every machine.
+   Static instances rather than one variable file: some browser/print paths
+   ignore the wght axis and fall back to the font's Thin default. */
 @font-face {
   font-family: "Noto Sans SC Web";
-  src: url("../fonts/NotoSansSC-subset.woff2") format("woff2-variations"),
-       url("../fonts/NotoSansSC-subset.woff2") format("woff2");
-  font-weight: 100 900;
+  src: url("../fonts/NotoSansSC-400.woff2") format("woff2");
+  font-weight: 300 500;
   font-style: normal;
   font-display: swap;
 }
-
+@font-face {
+  font-family: "Noto Sans SC Web";
+  src: url("../fonts/NotoSansSC-700.woff2") format("woff2");
+  font-weight: 501 760;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans SC Web";
+  src: url("../fonts/NotoSansSC-800.woff2") format("woff2");
+  font-weight: 761 900;
+  font-style: normal;
+  font-display: swap;
+}
 @font-face {
   font-family: "Noto Sans KR Web";
   src: url("../fonts/NotoSansKR-subset.woff2") format("woff2");
