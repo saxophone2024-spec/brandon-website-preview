@@ -5,9 +5,14 @@ BIN = "/workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headl
 PORT = 8791
 
 
+class Server(socketserver.TCPServer):
+    # repeated builds reuse the port instead of failing on a TIME_WAIT socket
+    allow_reuse_address = True
+
+
 def serve():
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT)
-    httpd = socketserver.TCPServer(("127.0.0.1", PORT), handler)
+    httpd = Server(("127.0.0.1", PORT), handler)
     httpd.daemon_threads = True
     t = threading.Thread(target=httpd.serve_forever, daemon=True)
     t.start()

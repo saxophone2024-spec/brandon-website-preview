@@ -62,6 +62,18 @@
   .kv dt { font-size: 6.4pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .kv dd { margin: 0; font-size: 8.4pt; }
 
+  .vid { display: grid; grid-template-columns: 10mm 36mm 1fr auto; column-gap: 5mm; align-items: baseline; padding: 6.4mm 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .vid:first-of-type { border-top: 1px solid var(--line-2); }
+  .vid .no { font-size: 6.8pt; font-weight: 700; letter-spacing: .1em; color: var(--accent); }
+  .vid .comp { font-size: 10.5pt; font-weight: 700; letter-spacing: -.02em; }
+  .vid .wk { font-size: 9.4pt; line-height: 1.35; }
+  .vid .wk em { display: block; font-style: normal; font-size: 7.4pt; color: var(--muted); margin-top: .9mm; }
+  .vid .lnk { font-size: 6.8pt; font-weight: 700; letter-spacing: .04em; color: var(--accent); white-space: nowrap; }
+  .livefoot { margin-top: 14mm; border-left: 2px solid var(--accent); padding: 1mm 0 1mm 4mm; }
+  .livefoot a { white-space: nowrap; }
+  .livefoot p { margin: 0; font-size: 8.2pt; color: var(--muted); }
+  .livefoot b { color: var(--ink); font-weight: 700; }
+
   @page { size: A4; margin: 0; }
   @media print { body { background: #fff; } .page { margin: 0; } .noprint { display: none; } }
   .noprint { position: fixed; right: 12px; bottom: 12px; background: #111; color: #fff; padding: 10px 16px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: 0; border-radius: 999px; cursor: pointer; }
@@ -109,7 +121,7 @@
       <p>He teaches at the College of Music, Seoul National University, and serves as President of the Classical Saxophone Association of Korea. He is the founder, Music Director and Conductor of the Brandon Saxophone Orchestra. In May 2026 he released his first essay collection, <em>The Person Who Continues Quietly</em>.</p>
     </div>
   </div>
-  <div class="foot"><span class="mono">Biography — last updated November 2026</span><span class="mono">02 / 05</span></div>
+  <div class="foot"><span class="mono">Biography — last updated November 2026</span><span class="mono">02 / 06</span></div>
 </section>
 
 <!-- 3 · REPERTOIRE -->
@@ -144,12 +156,67 @@
     <tr><td class="composer">KBS Symphony · National Symphony</td><td>Concerto engagements</td><td class="note">Korea</td></tr>
     <tr><td class="composer">Cincinnati Symphony</td><td>World premiere — Susan Botti concerto</td><td class="note">USA</td></tr>
   </table>
-  <div class="foot"><span class="mono">Repertoire is representative — full list on request</span><span class="mono">03 / 05</span></div>
+  <div class="foot"><span class="mono">Repertoire is representative — full list on request</span><span class="mono">03 / 06</span></div>
 </section>
 
-<!-- 4 · DISCOGRAPHY / PRESS -->
+<!-- 4 · LIVE VIDEO — orchestra concertos -->
 <section class="page">
-  <div style="display:flex;justify-content:space-between;align-items:baseline" class="rule"><span class="mono" style="color:var(--accent)">03 — Discography &amp; press</span><span class="mono">Seven albums · one book</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline" class="rule"><span class="mono" style="color:var(--accent)">03 — Live video</span><span class="mono">Orchestra concertos · live video links</span></div>
+  <h2 style="margin-top:9mm">On stage with orchestra,<br>in performance.</h2>
+  <p class="lead" style="margin-top:6mm;max-width:152mm">Seven complete performances filmed live in concert with Korean symphony orchestras — from Ibert’s <em>Concertino da Camera</em> to Glazunov’s concerto and Gardel’s <em>Por una Cabeza</em>. Each entry links to the full video.</p>
+  <div class="vids" style="margin-top:9mm">
+    <a class="vid" href="https://youtu.be/PAdUJZkXtkQ">
+      <span class="no">01</span>
+      <span class="comp">Ibert</span>
+      <span class="wk">Concertino da Camera<em>Busan Philharmonic Orchestra · cond. Seokwon Hong</em></span>
+      <span class="lnk">youtu.be/PAdUJZkXtkQ</span>
+    </a>
+    <a class="vid" href="https://youtu.be/8nbcE3p2q4s">
+      <span class="no">02</span>
+      <span class="comp">Molinelli</span>
+      <span class="wk">Four Pictures from New York</span>
+      <span class="lnk">youtu.be/8nbcE3p2q4s</span>
+    </a>
+    <a class="vid" href="https://youtu.be/sJrbL8uWbuo">
+      <span class="no">03</span>
+      <span class="comp">Milhaud</span>
+      <span class="wk">Scaramouche, Op. 165c<em>National Symphony Orchestra of Korea</em></span>
+      <span class="lnk">youtu.be/sJrbL8uWbuo</span>
+    </a>
+    <a class="vid" href="https://youtu.be/yYZ7X_QEJIs">
+      <span class="no">04</span>
+      <span class="comp">Creston</span>
+      <span class="wk">Concerto for Alto Saxophone and Orchestra, Op. 26<em>Hankyung Philharmonic Orchestra · Korean premiere</em></span>
+      <span class="lnk">youtu.be/yYZ7X_QEJIs</span>
+    </a>
+    <a class="vid" href="https://youtu.be/ZvluVBiee5c">
+      <span class="no">05</span>
+      <span class="comp">Waignein</span>
+      <span class="wk">Rhapsody for Alto Saxophone and Orchestra</span>
+      <span class="lnk">youtu.be/ZvluVBiee5c</span>
+    </a>
+    <a class="vid" href="https://youtu.be/aOa4EsPDNhI">
+      <span class="no">06</span>
+      <span class="comp">Glazunov</span>
+      <span class="wk">Concerto in E-flat major, Op. 109<em>With string orchestra · Yeosu, 2022</em></span>
+      <span class="lnk">youtu.be/aOa4EsPDNhI</span>
+    </a>
+    <a class="vid" href="https://youtu.be/MOFeJFMQg9s">
+      <span class="no">07</span>
+      <span class="comp">Gardel</span>
+      <span class="wk">Por una Cabeza<em>KBS Symphony Orchestra</em></span>
+      <span class="lnk">youtu.be/MOFeJFMQg9s</span>
+    </a>
+  </div>
+  <div class="livefoot">
+    <p><b>Brandon Choi’s Connection</b> — the artist’s YouTube channel carries the full concert films, recital footage and masterclasses.<br><a href="https://www.youtube.com/@classicsaxophonistbrandonchoi" style="color:var(--accent);text-decoration:none">youtube.com/@classicsaxophonistbrandonchoi</a></p>
+  </div>
+  <div class="foot"><span class="mono">Filmed live in concert · full performances on YouTube</span><span class="mono">04 / 06</span></div>
+</section>
+
+<!-- 5 · DISCOGRAPHY / PRESS -->
+<section class="page">
+  <div style="display:flex;justify-content:space-between;align-items:baseline" class="rule"><span class="mono" style="color:var(--accent)">04 — Discography &amp; press</span><span class="mono">Seven albums · one book</span></div>
   <div class="two" style="margin-top:9mm">
     <div>
       <h3>Discography</h3>
@@ -175,17 +242,17 @@
   </div>
   <h3 style="margin-top:10mm">Listen &amp; watch</h3>
   <table>
-    <tr><td class="composer">Ibert — Concertino da Camera</td><td>Live with the Busan Philharmonic, 2026 — 6.7M views on YouTube</td><td class="note">YouTube</td></tr>
+    <tr><td class="composer">Ibert — Concertino da Camera</td><td><a href="https://youtu.be/PAdUJZkXtkQ" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--accent)">Live with the Busan Philharmonic, 2026 — 6.7M views on YouTube</a></td><td class="note">YouTube</td></tr>
     <tr><td class="composer">Brandon Choi’s Connection</td><td>Artist channel — performances, masterclasses, releases (51K)</td><td class="note">YouTube</td></tr>
     <tr><td class="composer">Albums</td><td>Beethoven, Rachmaninoff, Winter Serenade, Saxophone Sonatas and more</td><td class="note">Apple Music · Spotify</td></tr>
     <tr><td class="composer">Instagram</td><td>@brandonjinwoochoi — 15.6K followers</td><td class="note">Instagram</td></tr>
   </table>
-  <div class="foot"><span class="mono">Streaming: Apple Music / Spotify / YouTube Music</span><span class="mono">04 / 05</span></div>
+  <div class="foot"><span class="mono">Streaming: Apple Music / Spotify / YouTube Music</span><span class="mono">05 / 06</span></div>
 </section>
 
-<!-- 5 · PHOTOS / STAGE -->
+<!-- 6 · PHOTOS / STAGE -->
 <section class="page">
-  <div style="display:flex;justify-content:space-between;align-items:baseline" class="rule"><span class="mono" style="color:var(--accent)">04 — Photographs &amp; stage</span><span class="mono">Hi-res files on request</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline" class="rule"><span class="mono" style="color:var(--accent)">05 — Photographs &amp; stage</span><span class="mono">Hi-res files on request</span></div>
   <div class="photos" style="margin-top:9mm">
     <figure><img src="assets/img/hero-portrait.jpg" alt="Press portrait, black and white"><figcaption>Portrait 01 — black &amp; white · © YEONINSA</figcaption></figure>
     <figure><img src="assets/img/about-portrait.jpg" alt="Press portrait, colour"><figcaption>Portrait 02 — colour · © Keunho Jung</figcaption></figure>
@@ -225,7 +292,7 @@
     <p class="lead">Mosphere Co., Ltd. · Eunice Choo, Director · Jian Seo, Manager<br><span class="mono">admin@mosphere.org · +82 10-8068-7678 · brandonjinwoochoi.com</span></p>
     <p class="mono" style="margin-top:5mm">Please credit the photographers. Higher-resolution files, additional angles and the full technical rider are available on request.</p>
   </div>
-  <div class="foot"><span class="mono">© 2026 Brandon Jinwoo Choi. All rights reserved.</span><span class="mono">05 / 05</span></div>
+  <div class="foot"><span class="mono">© 2026 Brandon Jinwoo Choi. All rights reserved.</span><span class="mono">06 / 06</span></div>
 </section>
 
 <button class="noprint" onclick="window.print()">Print / Save as PDF</button>

@@ -5,7 +5,7 @@
 ```
 index.html                 메인 (KR/EN, 프로필·섭외·일정·EPK·미디어·문의)
 jp/index.html              일본어판 (/jp/) — 같은 디자인, 일본어 단일 언어
-epk.html                   5쪽 EPK (A4 인쇄용, 같은 톤)
+epk.html                   6쪽 EPK (A4 인쇄용, 같은 톤)
 assets/css/style.css       디자인 시스템
 assets/css/jp.css          일본어 조판 보정 (Noto Sans JP·행간·자간·내비 접힘)
 assets/js/main.js          언어·내비·모바일 메뉴·리빌·EPK 탭·복사·문의 폼·일정 필터
@@ -65,7 +65,16 @@ python3 tools/schedule/parse.py && python3 tools/schedule/build.py
 
 - 1440 / 834 / 390 / 320px 렌더 — 가로 스크롤 0, 겹침 없음, Pretendard 적용 확인
 - 언어 전환·유지, EPK 탭, 바이오 복사, 프로그램→폼 자동 선택, 모바일 메뉴, 플로팅 CTA(문의 섹션에서 숨김) 동작 확인
-- EPK PDF 5쪽 A4, 같은 톤(화이트·Pretendard·코발트)
+- EPK PDF 6쪽 A4, 같은 톤(화이트·Pretendard·코발트)
+- EPK 4쪽(Live video)의 유튜브 실황 7건은 행 전체가 `https://youtu.be/…` 링크 — PDF에서도 링크 주석이 살아 있는지 `pymupdf`(`page.get_links()`)로 확인
+
+## EPK PDF 재생성
+
+```bash
+python3 tools/make_epk_pdf.py   # epk.html → assets/downloads/Brandon-Choi-EPK-2026.pdf (6쪽 A4)
+```
+
+생성 후 `assets/downloads/Brandon-Choi-EPK-2026.pdf`를 `downloads/Brandon-Choi-EPK-2026.pdf`(해외 제안 메일 첨부본)에도 복사한다.
 
 ## 남은 확인
 
