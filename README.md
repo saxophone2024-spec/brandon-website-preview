@@ -78,6 +78,6 @@ python3 tools/make_epk_pdf.py   # epk.html → assets/downloads/Brandon-Choi-EPK
 
 ## 남은 확인
 
-- **연락처**: 공식 번호 `+82 10-8068-7678`(서지안 매니저)로 통일 — 사이트 전화 링크·매니지먼트 표기(유니스 추 이사 · 서지안 매니저) 유지.
+- **연락처**: 공식 번호 `+82 10-8068-7678`(서지안 매니저)로 통일 — 담당 표기는 `서지안 매니저 / Jian Seo, Manager`만 노출. 2026-12-09 대표 지시로 유니스 추 이사 표기를 KR·EN·JP·EPK에서 모두 제거(재도입 금지).
 - GitHub Pages 설정(저장소 Settings → Pages → main / root)은 Pickle GitHub 앱 권한 밖이라 사용자 1회 설정 필요.
 - 도메인(`www.brandonjinwoochoi.com`)은 Wix DNS → GitHub Pages 전환 작업 별도.
