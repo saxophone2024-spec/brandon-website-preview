@@ -81,3 +81,16 @@ python3 tools/make_epk_pdf.py   # epk.html → assets/downloads/Brandon-Choi-EPK
 - **연락처**: 공식 번호 `+82 10-8068-7678`(서지안 매니저)로 통일 — 담당 표기는 `서지안 매니저 / Jian Seo, Manager`만 노출. 2026-12-09 대표 지시로 유니스 추 이사 표기를 KR·EN·JP·EPK에서 모두 제거(재도입 금지).
 - GitHub Pages 설정(저장소 Settings → Pages → main / root)은 Pickle GitHub 앱 권한 밖이라 사용자 1회 설정 필요.
 - 도메인(`www.brandonjinwoochoi.com`)은 Wix DNS → GitHub Pages 전환 작업 별도.
+
+## 中文版 (/zh/)
+
+- `zh/index.html` — 简体中文单语页面（首页 · 艺术家简介 · 演出与合作 A–F · 演出日程 · 音乐作品 · 音乐教育 · 新闻与媒体 · 图片与视频 · 艺术家资料下载 · 演出邀约与联系方式），与主站共用 `assets/css/style.css`，另加 `assets/css/zh.css`（简中排版、导航折叠、六节目三栏）。图片与 PDF 用 `../assets/` 相对路径。
+- `zh/epk.html` — 中文 EPK（A4 · 7 页 · 可打印），`tools/make_epk_pdf_zh.py` 渲染为 `assets/downloads/Brandon-Choi-EPK-2026-ZH.pdf`（headless Chromium `pg.pdf`，与 `tools/make_epk_pdf.py` 同一方式）。
+- `assets/fonts/NotoSansSC-subset.woff2` — 本站用字子集（约 830 字 / 232 KB，可变字重 100–900）；`NotoSansKR-subset.woff2` 只为中文页里引用的韩文书名/节目名。**不依赖 jsDelivr / Google Fonts**，中国大陆访问与 PDF 渲染一致。
+- 语言切换 — `KR / EN / JP / 简体中文` 四语互通；三页都带 `hreflang`（ko·en·ja·zh-Hans·x-default）。
+- 搜索 — 中文页与中文 EPK 的 `<title>`、`description`、`keywords`（韩国古典萨克斯管演奏家、萨克斯管协奏曲演出、交响乐团萨克斯管独奏家等 8 组）与 `Person` / `ProfessionalService` 结构化数据（`@graph` 两段 JSON-LD）。
+- 中文页不加载 YouTube 播放器；影像为外链 + “中国大陆观看说明”（可来函索取 MP4 / 中文字幕版）。
+
+```bash
+python3 tools/make_epk_pdf_zh.py   # → assets/downloads/Brandon-Choi-EPK-2026-ZH.pdf
+```
