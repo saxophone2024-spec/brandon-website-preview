@@ -131,6 +131,14 @@ def idx_body(lang):
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E63YYV4H4Y"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){{dataLayer.push(arguments);}}
+gtag('js', new Date());
+gtag('config', 'G-E63YYV4H4Y');
+</script>
 </head>
 <body>
 {nav(lang, None, current='insights')}
@@ -260,6 +268,14 @@ def article_page(lang, slug):
 <link rel="stylesheet" href="/assets/css/page.css?v=20261214a">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E63YYV4H4Y"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){{dataLayer.push(arguments);}}
+gtag('js', new Date());
+gtag('config', 'G-E63YYV4H4Y');
 </script>
 </head>
 <body>

@@ -254,6 +254,14 @@ def service_page(lang, slug):
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E63YYV4H4Y"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){{dataLayer.push(arguments);}}
+gtag('js', new Date());
+gtag('config', 'G-E63YYV4H4Y');
+</script>
 </head>
 <body>
 {nav(lang, slug, current='booking')}
@@ -516,6 +524,14 @@ def en_home():
 <link rel="stylesheet" href="/assets/css/page.css?v=20261214a">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E63YYV4H4Y"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){{dataLayer.push(arguments);}}
+gtag('js', new Date());
+gtag('config', 'G-E63YYV4H4Y');
 </script>
 </head>
 <body>
