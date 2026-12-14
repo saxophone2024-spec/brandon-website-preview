@@ -175,3 +175,30 @@ html[lang="zh-Hans"] body { letter-spacing: 0; line-height: 1.8; }
   .ilist .imeta { grid-column: 2; }
   .faq .a { padding-left: 34px; padding-right: 10px; }
 }
+
+/* ---------- Korean line breaking ---------- */
+.phero h1, .h2, .h3, .shead h2, .fmt h3, .vid__side h3, .who__item b, .faq summary,
+.ilist .ititle, .art__head h1, .art__body h2, .art__body h3, .book__card h2, .phero__crumb {
+  word-break: keep-all;
+}
+.prose p, .art__body p, .art__body li, .faq .a p, .phero__lead, .who__item span, .fmt p,
+.evid__what, .book__dl dd, .art__source, .art__foot p {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* ---------- compact navigation on small screens ---------- */
+@media (max-width: 900px) {
+  .nav { height: auto; min-height: 64px; }
+  .nav__inner { flex-wrap: wrap; row-gap: 2px; padding-block: 8px; }
+  .nav__links {
+    display: flex; order: 3; width: 100%; gap: 0; overflow-x: auto;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 2px 0 4px;
+  }
+  .nav__links::-webkit-scrollbar { display: none; }
+  .nav__link { white-space: nowrap; font-size: 13.5px; padding: 7px 10px; }
+  .nav .btn--sm { display: none; }
+  .lang > a, .lang > span { padding: 5px 7px; font-size: 11px; }
+  .phero { padding-top: clamp(112px, 17vw, 140px); }
+  .art { padding-top: clamp(108px, 16vw, 132px); }
+}
