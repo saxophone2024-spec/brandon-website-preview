@@ -390,7 +390,7 @@ EN_HOME = {
     "lead": "A saxophonist who has widened the place of the classical saxophone — in the concert hall, on record, and in the room where people gather.",
     "profile": [
         "Brandon Jinwoo Choi studied at the Conservatoire de Lyon with Jean-Denis Michat, then earned his Master’s degree and — as the youngest Korean to do so — a Doctor of Musical Arts at the University of Cincinnati College-Conservatory of Music on a full scholarship. His teachers and mentors include Claude Delangle, Arno Bornkamp, Nobuya Sugawa and Jean-Yves Fourmeau.",
-        "He gave the world premiere of Susan Botti’s Saxophone Concerto with the Cincinnati Symphony Orchestra, and became the first Korean classical saxophonist to give a recital at Lincoln Center in New York. He has appeared as soloist with the KBS Symphony Orchestra, the National Symphony Orchestra of Korea, and the Suwon, Incheon, Busan, Gwangju, Changwon, Cheonan, Cheongju and Gwacheon philharmonics, the Gangnam Symphony and the Hankyung Arte Philharmonic.",
+        "He gave the world premiere of Susan Botti’s Saxophone Concerto with the University of Cincinnati Wind Orchestra, and became the first Korean classical saxophonist to give a recital at Lincoln Center in New York. He has appeared as soloist with the KBS Symphony Orchestra, the National Symphony Orchestra of Korea, and the Suwon, Incheon, Busan, Gwangju, Changwon, Cheonan, Cheongju and Gwacheon philharmonics, the Gangnam Symphony and the Hankyung Arte Philharmonic.",
         "His 2024 album Beethoven was described by critics as “a journey across the sea of breath”; Rachmaninoff (2023) was made with pianist Ilya Rashkovskiy. Further releases include Saxophone Sonatas, Winter Serenade, The Saxophonist and Dreaming. His concert tour with soprano Sumi Jo and a recital with conductor Han-Na Chang at the Daejeon Grand Festival brought the instrument to a wider public.",
         "In May 2026 he published his first essay collection, The Person Who Continues Quietly. He teaches at the College of Music, Seoul National University, serves as President of the Classical Saxophone Association of Korea, and is founder, Music Director and Conductor of the Brandon Saxophone Orchestra.",
     ],
@@ -419,7 +419,7 @@ EN_HOME = {
     ],
     "career": [
         ("Lincoln Center, New York", "Recital — first Korean classical saxophonist"),
-        ("Cincinnati Symphony Orchestra", "World premiere — Susan Botti, Saxophone Concerto"),
+        ("University of Cincinnati Wind Orchestra", "World premiere — Susan Botti, Saxophone Concerto"),
         ("KBS Symphony Orchestra", "Soloist, Seoul Arts Center"),
         ("National Symphony Orchestra of Korea", "Milhaud, Scaramouche"),
         ("Seoul Arts Center · Lotte Concert Hall", "Recitals, concertos and galas"),

@@ -58,7 +58,7 @@ ARTICLES["ko"]["what-is-classical-saxophone"] = {
 <p>이 작품들이 보여 주는 것은 색소폰이 오케스트라에서 ‘특수 효과’가 아니라 하나의 성부로 기능할 수 있다는 점이다. 다만 그 기회가 많지 않았기 때문에, 연주자들은 오케스트라 작품보다 협주곡과 독주 작품, 그리고 편곡을 통해 레퍼토리를 넓혀 왔다.</p>
 
 <h2>협주곡이라는 중심</h2>
-<p>클래식 색소폰의 레퍼토리는 협주곡을 중심으로 형성됐다. 이베르의 〈실내 협주곡〉, 글라주노프의 협주곡, 크레스턴과 달의 협주곡이 반복해서 연주되는 기준점이고, 그 뒤로 몰리넬리와 같은 작곡가들이 새로운 작품을 더해 왔다. 현대 작곡가의 신작도 꾸준히 나온다. 수잔 보티의 색소폰 협주곡은 2014년에 초연됐다.</p>
+<p>클래식 색소폰의 레퍼토리는 협주곡을 중심으로 형성됐다. 이베르의 〈실내 협주곡〉, 글라주노프의 협주곡, 크레스턴과 달의 협주곡이 반복해서 연주되는 기준점이고, 그 뒤로 몰리넬리와 같은 작곡가들이 새로운 작품을 더해 왔다. 현대 작곡가의 신작도 꾸준히 나온다. 수잔 보티의 색소폰 협주곡은 2014년 University of Cincinnati Wind Orchestra가 초연했다.</p>
 <p>협주곡은 연주자에게 특정한 능력을 요구한다. 오케스트라의 음량을 뚫고 음색을 유지하는 힘, 긴 프레이즈를 한 호흡으로 끌고 가는 통제, 그리고 악기의 음역 안에서 관현악과 겹치지 않는 위치를 스스로 찾는 감각이다. 이 세 가지가 클래식 색소폰 연주의 실제 훈련 내용이다.</p>
 
 <h2>한국에서의 위치</h2>
@@ -102,7 +102,7 @@ ARTICLES["ko"]["saxophone-concerto-repertoire"] = {
 <p>이탈리아 작곡가 로베르토 몰리넬리는 색소폰을 위한 여러 작품을 남겼다. 〈Four Pictures from New York〉는 협주곡 형식은 아니지만 오케스트라와 색소폰이 함께 연주되는 대표적인 작품으로, 도시적 이미지와 리듬이 중심을 이룬다. 협주곡보다 짧고 대중적인 성격이 강해 프로그램의 오프닝이나 후반부에 자주 놓인다.</p>
 
 <h2>보티 — 〈색소폰 협주곡〉</h2>
-<p>현대 작곡가 수전 보티(Guggenheim Fellow, 맨해튼 음악학교 교수)의 작품으로, 2014년 초연됐다. 브랜든 최가 초연에 참여했고, 이 사이트의 바이오에도 이 기록이 남아 있다. 현대 작품은 악보와 오케스트레이션 자료의 대여 조건, 연주 시간, 특수 주법의 유무를 사전에 확인해야 한다.</p>
+<p>현대 작곡가 수전 보티(Guggenheim Fellow, 맨해튼 음악학교 교수)의 작품으로, 2014년 University of Cincinnati Wind Orchestra와 초연됐다. 브랜든 최가 협연자로 초연에 참여했고, 이 사이트의 바이오에도 이 기록이 남아 있다. 현대 작품은 악보와 오케스트레이션 자료의 대여 조건, 연주 시간, 특수 주법의 유무를 사전에 확인해야 한다.</p>
 
 <h2>기획자가 확인해야 할 것</h2>
 <ul>
@@ -285,7 +285,7 @@ ARTICLES["en"]["what-is-classical-saxophone"] = {
 <p>What these scores show is that the saxophone can function as a voice in an orchestra rather than a special effect. Because those opportunities were few, players widened the repertoire through concertos, solo works and transcription.</p>
 
 <h2>The concerto at the centre</h2>
-<p>The classical repertoire grew around the concerto: Ibert’s <em>Concertino da Camera</em>, Glazunov’s Concerto, the concertos of Creston and Dahl as recurring reference points, with later works by Molinelli and others. New music keeps arriving; Susan Botti’s Saxophone Concerto was premiered in 2014.</p>
+<p>The classical repertoire grew around the concerto: Ibert’s <em>Concertino da Camera</em>, Glazunov’s Concerto, the concertos of Creston and Dahl as recurring reference points, with later works by Molinelli and others. New music keeps arriving; Susan Botti’s Saxophone Concerto was premiered in 2014 by the University of Cincinnati Wind Orchestra.</p>
 <p>A concerto asks three specific things of a player: the strength to keep colour through an orchestra, the control to carry a long phrase on one breath, and the sense to find a register where the instrument does not collide with the orchestra. Those three are the real content of classical saxophone training.</p>
 
 <h2>Where it stands in Korea</h2>
@@ -329,7 +329,7 @@ ARTICLES["en"]["saxophone-concerto-repertoire"] = {
 <p>The Italian composer Roberto Molinelli has written several works for saxophone. <em>Four Pictures from New York</em> is not a concerto but a concert piece for saxophone and orchestra built on urban images and rhythm. Shorter and more directly communicative than a concerto, it often opens or closes a programme.</p>
 
 <h2>Botti — Saxophone Concerto</h2>
-<p>A work by the contemporary composer Susan Botti (Guggenheim Fellow, professor at the Manhattan School of Music), premiered in 2014 with Brandon Choi among the performers; the premiere is recorded in the biography on this site. For a contemporary work, confirm the rental terms for score and materials, the duration, and whether extended techniques are required.</p>
+<p>A work by the contemporary composer Susan Botti (Guggenheim Fellow, professor at the Manhattan School of Music), premiered in 2014 by the University of Cincinnati Wind Orchestra with Brandon Choi as soloist; the premiere is recorded in the biography on this site. For a contemporary work, confirm the rental terms for score and materials, the duration, and whether extended techniques are required.</p>
 
 <h2>What a presenter should confirm</h2>
 <ul>
