@@ -116,6 +116,7 @@ def footer(lang):
         <p class="foot__wordmark">Brandon Choi<i>.</i></p>
         <p class="foot__roles">{u['footer_roles']}</p>
         <p class="foot__roles" style="margin-top:10px">admin@mosphere.org &middot; +82 10-8068-7678</p>
+        <p class="foot__roles" style="margin-top:6px"><a href="https://mosphere.org/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line-2)">Mosphere Co., Ltd. (주)모스피어 &nearr;</a></p>
       </div>
       <div class="foot__col">
         <h3>{u['svc_label']}</h3>
