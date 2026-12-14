@@ -3,3 +3,5 @@ tools/schedule/doc.txt
 tools/schedule/records.json
 tools/schedule/__pycache__/
 shots/
+__pycache__/
+*.pyc
