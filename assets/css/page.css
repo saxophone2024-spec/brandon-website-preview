@@ -222,6 +222,14 @@ html[lang="zh-Hans"] body { letter-spacing: 0; line-height: 1.8; }
 .corp .facts { margin-top: 16px; }
 .corp .evid { margin-top: 10px; }
 .corp__faq .faq { margin-top: 14px; }
+/* the eyebrow label is inline-flex, which breaks long labels into columns on
+   narrow screens — let it wrap as one line of text there */
+@media (max-width: 640px) {
+  .phero .label { display: block; line-height: 1.6; }
+  .phero .label::before { display: inline-block; vertical-align: middle; margin-right: 8px; }
+  .phero .label__more { display: none; }
+}
+
 @media (max-width: 980px) {
   .who--3 { grid-template-columns: 1fr 1fr; }
   .corp-vids { grid-template-columns: 1fr 1fr; }
