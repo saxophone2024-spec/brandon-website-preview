@@ -203,8 +203,8 @@ html[lang="zh-Hans"] body { letter-spacing: 0; line-height: 1.8; }
   .nav__link { white-space: nowrap; font-size: 13.5px; padding: 7px 10px; }
   .nav .btn--sm { display: none; }
   .lang > a, .lang > span { padding: 5px 7px; font-size: 11px; }
-  .phero { padding-top: clamp(112px, 17vw, 140px); }
-  .art { padding-top: clamp(108px, 16vw, 132px); }
+  .phero { padding-top: calc(var(--nav-h) + 28px); }
+  .art { padding-top: calc(var(--nav-h) + 24px); }
 }
 
 /* ---------- corporate booking block (main page #corporate) ---------- */
