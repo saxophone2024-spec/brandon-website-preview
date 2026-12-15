@@ -189,6 +189,10 @@ html[lang="zh-Hans"] body { letter-spacing: 0; line-height: 1.8; }
 
 /* ---------- compact navigation on small screens ---------- */
 @media (max-width: 900px) {
+  /* the header holds two rows here (brand + section links); keep the page
+     padding and anchor scroll offset in step with it — main.js refines this
+     to the header's measured height. */
+  html[lang="ko"] { --nav-h: 100px; }
   .nav { height: auto; min-height: 64px; }
   .nav__inner { flex-wrap: wrap; row-gap: 2px; padding-block: 8px; }
   .nav__links {

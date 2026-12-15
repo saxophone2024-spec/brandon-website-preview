@@ -46,6 +46,24 @@
   window.addEventListener('resize', onScroll);
   onScroll();
 
+  /* 2b. keep the fixed-header offset equal to the header's real height.
+     On small screens the header holds two rows (brand + links), so the CSS
+     default (--nav-h: 64px) would let the hero slide underneath it. */
+  function syncNavHeight() {
+    if (!nav) return;
+    var h = Math.round(nav.getBoundingClientRect().height);
+    if (h > 0) doc.style.setProperty('--nav-h', h + 'px');
+  }
+  syncNavHeight();
+  window.addEventListener('resize', syncNavHeight);
+  window.addEventListener('orientationchange', syncNavHeight);
+  window.addEventListener('load', syncNavHeight);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncNavHeight);
+  setTimeout(syncNavHeight, 300);
+  document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
+    b.addEventListener('click', function () { setTimeout(syncNavHeight, 0); });
+  });
+
   // hide floating CTA while typing in the form
   var formEl = document.getElementById('book-form');
   if (formEl && window.matchMedia('(max-width: 900px)').matches) {

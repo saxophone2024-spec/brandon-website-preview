@@ -8,7 +8,7 @@
     try { window.gtag('event', name, params || {}); } catch (e) {}
   }
   function placement(el) {
-    var sec = el.closest('section[id], div[id="corporate"]');
+    var sec = el.closest('section[id]');
     return (sec && sec.id) || 'page';
   }
   function track(fn) {
@@ -16,22 +16,6 @@
       var el = e.target.closest('a,button,summary');
       if (el) fn(el);
     }, true);
-  }
-
-  /* corporate lecture-concert area: viewed */
-  var corp = document.getElementById('corporate');
-  if (corp && 'IntersectionObserver' in window) {
-    var seen = false;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting && !seen) {
-          seen = true;
-          send('corporate_area_view', { section: 'corporate', language: document.documentElement.dataset.lang || document.documentElement.lang });
-          io.disconnect();
-        }
-      });
-    }, { threshold: 0.35 });
-    io.observe(corp);
   }
 
   /* clicks */
@@ -66,11 +50,11 @@
 
     /* booking enquiry */
     if (el.dataset.ga === 'corporate_email' || /^mailto:/.test(href)) {
-      send(corp && corp.contains(el) ? 'corporate_email_click' : 'booking_email_click', { placement: placement(el) });
+      send('booking_email_click', { placement: placement(el) });
       return;
     }
     if (href === '#contact' || /#contact$/.test(href)) {
-      send(corp && corp.contains(el) ? 'corporate_cta_click' : 'booking_cta_click', {
+      send('booking_cta_click', {
         placement: placement(el),
         program: el.dataset.program || ''
       });
