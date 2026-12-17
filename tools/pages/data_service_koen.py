@@ -3,9 +3,10 @@
 
 KO = {
     "vip-dinner": {
-        "title": "VIP 디너 · 프라이빗 콘서트 섭외 | 브랜든 최",
-        "desc": "호텔·레스토랑·프라이빗 살롱·저택에서의 VIP 디너와 프라이빗 콘서트. 클래식 색소포니스트 브랜든 최의 20~60분 라이브, 피아노·핸드팬·솔로 편성. (주)모스피어 서지안 매니저 010-8068-7678.",
+        "title": "프라이빗 콘서트 섭외 | 브랜든 최",
+        "desc": "호텔·레스토랑·프라이빗 살롱·저택에서의 프라이빗 콘서트. 클래식 색소포니스트 브랜든 최의 20~60분 라이브, 피아노·핸드팬·솔로 편성. (주)모스피어 서지안 매니저 010-8068-7678.",
         "kicker": "VIP DINNER & PRIVATE CONCERT",
+        "ld_audience": "호텔 · 레스토랑 프라이빗 콘서트",
         "h1": "식사가 끝난 뒤에도 남는 소리.",
         "lead": "한 테이블, 혹은 스무 명의 초대. 작은 규모일수록 연주의 밀도는 높아집니다.",
         "intro": [
@@ -49,7 +50,7 @@ KO = {
         "aside": [("편성", "솔로 · 피아노 · 핸드팬"), ("기준 시간", "20~60분 (협의)"), ("출연 지역", "전국 · 해외")],
     },
     "corporate-events": {
-        "title": "기업 행사 · 고객 초청 음악회 섭외 | 브랜든 최",
+        "title": "고객 초청 음악회 섭외 | 브랜든 최",
         "desc": "창립기념·송년·신년·고객 초청 음악회. 클래식 색소포니스트 브랜든 최의 오프닝 연주, 60분 초청 음악회, 연주와 토크, 오케스트라 협연. (주)모스피어 서지안 매니저 010-8068-7678.",
         "kicker": "CORPORATE EVENTS & CLIENT CONCERTS",
         "h1": "고객을 초대하는 가장 조용한 방법.",
@@ -95,8 +96,8 @@ KO = {
         "aside": [("편성", "솔로 · 듀오 · 앙상블 · 오케스트라"), ("기준 시간", "20~60분 (협의)"), ("출연 지역", "전국 · 해외")],
     },
     "luxury-brand-events": {
-        "title": "럭셔리 브랜드 행사 · 론칭 공연 섭외 | 브랜든 최",
-        "desc": "브랜드 론칭·쇼룸·VIP 리셉션·아트페어를 위한 라이브 색소폰. 클래식 색소포니스트 브랜든 최의 15~60분 공연, 솔로·피아노·핸드팬·앙상블 편성. (주)모스피어 서지안 매니저 010-8068-7678.",
+        "title": "살롱 · 아트페어 연주 섭외 | 브랜든 최",
+        "desc": "아트페어·쇼룸·살롱 리셉션을 위한 라이브 색소폰. 클래식 색소포니스트 브랜든 최의 15~60분 공연, 솔로·피아노·핸드팬·앙상블 편성. (주)모스피어 서지안 매니저 010-8068-7678.",
         "kicker": "LUXURY BRAND EVENTS & LAUNCHES",
         "h1": "브랜드의 첫 30초를 만드는 소리.",
         "lead": "론칭 · 쇼룸 · VIP 리셉션 · 아트페어. 공간의 톤을 정하는 라이브 색소폰.",
@@ -142,9 +143,10 @@ KO = {
         "aside": [("편성", "솔로 · 피아노 · 핸드팬 · 앙상블"), ("기준 시간", "15~60분 (협의)"), ("출연 지역", "전국 · 해외")],
     },
     "lecture-concert": {
-        "title": "기업 강연 · 렉처 콘서트 섭외 | 브랜든 최",
-        "desc": "브레인·리더십·웰니스·호흡을 주제로 한 기업 강연과 렉처 콘서트. 저서 『조용히 계속하는 사람』의 저자, 클래식 색소포니스트 브랜든 최. 40~90분 구성, 북토크·워크숍 가능. (주)모스피어 서지안 매니저.",
+        "title": "강연 · 렉처 콘서트 섭외 | 브랜든 최",
+        "desc": "브레인·리더십·웰니스·호흡을 주제로 한 강연과 렉처 콘서트. 저서 『조용히 계속하는 사람』의 저자, 클래식 색소포니스트 브랜든 최. 40~90분 구성, 북토크·워크숍 가능. (주)모스피어 서지안 매니저.",
         "kicker": "LECTURE CONCERT & CORPORATE TALKS",
+        "ld_audience": "강연 · 리더십 세션",
         "h1": "연주가 끝난 뒤에 남는 이야기.",
         "lead": "브레인 · 리더십 · 웰니스 · 호흡. 저서 『조용히 계속하는 사람』을 축으로 한 렉처 콘서트.",
         "intro": [
@@ -240,9 +242,10 @@ KO = {
 
 EN = {
     "vip-dinner": {
-        "title": "VIP dinner & private concert booking | Brandon Jinwoo Choi",
-        "desc": "VIP dinners and private concerts in hotels, restaurants, private salons and residences. Classical saxophonist Brandon Jinwoo Choi, 20–60 minute sets with piano, handpan or solo. Management: Jian Seo, Mosphere Co., Ltd.",
+        "title": "Private concerts | Brandon Jinwoo Choi",
+        "desc": "Private concerts in hotels, restaurants, private salons and residences. Classical saxophonist Brandon Jinwoo Choi, 20–60 minute sets with piano, handpan or solo. Management: Jian Seo, Mosphere Co., Ltd.",
         "kicker": "VIP DINNER & PRIVATE CONCERT",
+        "ld_audience": "Hotel & restaurant private concerts",
         "h1": "The sound that stays after dinner.",
         "lead": "One table, or twenty guests. The smaller the room, the denser the performance.",
         "intro": [
@@ -286,7 +289,7 @@ EN = {
         "aside": [("Formats", "solo · piano · handpan"), ("Running time", "20–60 min (negotiable)"), ("Travel", "Korea · worldwide")],
     },
     "corporate-events": {
-        "title": "Corporate events & client concerts | Brandon Jinwoo Choi",
+        "title": "Client recitals | Brandon Jinwoo Choi",
         "desc": "Anniversaries, year-end and new-year events, client concerts. Opening sets, sixty-minute client recitals, music with talk, and concerto appearances with orchestra. Classical saxophonist Brandon Jinwoo Choi. Management: Jian Seo, Mosphere Co., Ltd.",
         "kicker": "CORPORATE EVENTS & CLIENT CONCERTS",
         "h1": "The quietest way to invite a client.",
@@ -332,8 +335,8 @@ EN = {
         "aside": [("Formats", "solo · duo · ensemble · orchestra"), ("Running time", "20–60 min (negotiable)"), ("Travel", "Korea · worldwide")],
     },
     "luxury-brand-events": {
-        "title": "Luxury brand events & launch performances | Brandon Jinwoo Choi",
-        "desc": "Live saxophone for brand launches, showrooms, VIP receptions and art fairs. Fifteen to sixty minute performances, solo, piano, handpan or ensemble. Classical saxophonist Brandon Jinwoo Choi. Management: Jian Seo, Mosphere Co., Ltd.",
+        "title": "Salon & art fair performances | Brandon Jinwoo Choi",
+        "desc": "Live saxophone for salons, showrooms, art fairs and private receptions. Fifteen to sixty minute performances, solo, piano, handpan or ensemble. Classical saxophonist Brandon Jinwoo Choi. Management: Jian Seo, Mosphere Co., Ltd.",
         "kicker": "LUXURY BRAND EVENTS & LAUNCHES",
         "h1": "The sound that sets the first thirty seconds.",
         "lead": "Launches, showrooms, VIP receptions, art fairs. Live saxophone that sets the tone of a room.",
@@ -379,9 +382,10 @@ EN = {
         "aside": [("Formats", "solo · piano · handpan · ensemble"), ("Running time", "15–60 min (negotiable)"), ("Travel", "Korea · worldwide")],
     },
     "lecture-concert": {
-        "title": "Corporate talks & lecture concerts | Brandon Jinwoo Choi",
-        "desc": "Corporate talks and lecture concerts on breath, recovery, leadership and wellness, from the author of *The Person Who Continues Quietly*. Forty to ninety minutes; book talks and workshops. Classical saxophonist Brandon Jinwoo Choi. Management: Jian Seo, Mosphere Co., Ltd.",
+        "title": "Talks & lecture concerts | Brandon Jinwoo Choi",
+        "desc": "Talks and lecture concerts on breath, recovery, leadership and wellness, from the author of *The Person Who Continues Quietly*. Forty to ninety minutes; book talks and workshops. Classical saxophonist Brandon Jinwoo Choi. Management: Jian Seo, Mosphere Co., Ltd.",
         "kicker": "LECTURE CONCERT & CORPORATE TALKS",
+        "ld_audience": "Talks and leadership sessions",
         "h1": "The story that stays after the music.",
         "lead": "Breath, leadership, wellness. Lecture concerts built around his essay *The Person Who Continues Quietly*.",
         "intro": [

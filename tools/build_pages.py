@@ -181,7 +181,7 @@ def service_page(lang, slug):
                 "performer": {"@id": PERSON_ID},
                 "areaServed": [{"@type": "Country", "name": "South Korea"},
                                {"@type": "Place", "name": "Worldwide"}],
-                "audience": {"@type": "Audience", "audienceType": c["who"][0][0]},
+                "audience": {"@type": "Audience", "audienceType": c.get("ld_audience", c["who"][0][0])},
             },
             {
                 "@type": "FAQPage",
@@ -393,7 +393,7 @@ gtag('config', 'G-E63YYV4H4Y');
 # ----------------------------------------------------------------- English home
 EN_HOME = {
     "title": "Brandon Jinwoo Choi | Korean Classical Saxophonist",
-    "desc": "Brandon Jinwoo Choi is a Korean classical saxophonist — the first Korean classical saxophonist to give a recital at Lincoln Center, soloist with the KBS Symphony, author of The Person Who Continues Quietly. Booking for corporate events, VIP dinners, luxury brand events, lecture concerts and music meditation.",
+    "desc": "Brandon Jinwoo Choi is a Korean classical saxophonist — the first Korean classical saxophonist to give a recital at Lincoln Center, soloist with the KBS Symphony, author of The Person Who Continues Quietly. Recitals, concertos, lecture concerts, private concerts and music meditation.",
     "h1": "Classical saxophonist<br>Brandon Jinwoo Choi",
     "lead": "A saxophonist who has widened the place of the classical saxophone — in the concert hall, on record, and in the room where people gather.",
     "profile": [

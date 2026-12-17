@@ -7,9 +7,37 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 
 MONTHS_EN = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
-TODAY = date(2026, 11, 28)
+TODAY = date.today()  # JS also hides past rows; keeping this live keeps the served HTML truthful
 
 recs = json.load(open(os.path.join(HERE, 'records.json'), encoding='utf-8'))
+
+# ---------------------------------------------------------------------------
+# Publication rule (대표 지시, 2026-12-18): the public site lists only stages the
+# public can attend or see — recitals, concerto appearances, invited concerts,
+# public lectures/talks, masterclasses, broadcast appearances.
+# Never published: workshops and association training, meetings, rehearsals,
+# personal appointments, closed corporate/private engagements, and photoshoot or
+# filming days. Mark such a record with "visibility": "unlisted" in records.json;
+# it stays in the data but is never rendered. INTERNAL markets below are a second
+# guard so a fresh calendar import cannot leak one back in.
+INTERNAL_MARKERS = (
+    "워크숍", "워크샵", "리허설", "회의", "미팅", "홈트", "가족", "내부 일정",
+    "workshop", "rehearsal", "meeting",
+)
+
+
+def is_public(r):
+    if r.get("visibility", "public") != "public":
+        return False
+    text = (r.get("ko", "") + " " + r.get("en", "")).lower()
+    return not any(m in text for m in INTERNAL_MARKERS)
+
+
+recs = [r for r in recs if is_public(r)]
+
+# the archive holds the record up to the current year; later dates live in "Upcoming"
+ARCHIVE_END = date.today().year
+ARCHIVE_START = min((r["year"] for r in recs), default=ARCHIVE_END)
 
 
 def esc(s):
@@ -99,7 +127,10 @@ def row(r, indent='', with_flag=False):
     parts.append('  <span class="sched-row__body">')
     parts.append('    ' + bilingual(r['ko'], r['en'], 'sched-row__title'))
     if show_venue(r):
-        parts.append(f'    <span class="sched-row__venue">{esc(r["venue"])}</span>')
+        if r.get('venueKo'):
+            parts.append('    ' + bilingual(r['venueKo'], r['venue'], 'sched-row__venue'))
+        else:
+            parts.append(f'    <span class="sched-row__venue">{esc(r["venue"])}</span>')
     parts.append('  </span>')
     if with_flag:
         parts.append('  <span class="sched-row__flag">Next</span>')
@@ -165,9 +196,9 @@ A('')
 A('    <div class="sched-archive">')
 A('      <div class="sched__head">')
 A('        <h3 class="sched__h"><span class="ko">전체 일정</span><span class="en">Full archive</span></h3>')
-A('        <span class="sched__count">2022 — 2026</span>')
+A('        <span class="sched__count">%d — %d</span>' % (ARCHIVE_START, ARCHIVE_END))
 A('      </div>')
-for year in sorted({r['year'] for r in recs}, reverse=True):
+for year in sorted({r['year'] for r in recs if r['year'] <= ARCHIVE_END}, reverse=True):
     yr = sorted([r for r in recs if r['year'] == year], key=sort_key)
     A(f'      <details class="sched-year" data-year="{year}">')
     A(f'        <summary><span class="sched-year__num">{year}</span>'
