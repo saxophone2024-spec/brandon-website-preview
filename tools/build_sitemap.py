@@ -10,6 +10,9 @@ SITE = "https://www.brandonjinwoochoi.com"
 LASTMOD = "2026-12-14"
 
 SERVICES = ["vip-dinner", "corporate-events", "luxury-brand-events", "lecture-concert", "music-meditation"]
+# GEO pages kept in the index and sitemap, but de-emphasised below the artist pages
+# so brand-search sitelinks lead with recitals, concertos, albums, lectures, meditation.
+LOW_PRIORITY = {"vip-dinner", "corporate-events", "luxury-brand-events"}
 ARTICLES = ["what-is-classical-saxophone", "saxophone-concerto-repertoire", "rachmaninoff-on-saxophone",
             "programming-for-events", "booking-a-classical-saxophonist"]
 
@@ -25,10 +28,16 @@ PAGES = [
     ("/en/insights/", "0.75", "weekly", "ark"),
 ]
 for s in SERVICES:
-    PAGES += [("/%s/" % s, "0.9", "monthly", s),
-              ("/en/%s/" % s, "0.8", "monthly", s),
-              ("/jp/%s/" % s, "0.65", "monthly", s),
-              ("/zh/%s/" % s, "0.65", "monthly", s)]
+    if s in LOW_PRIORITY:
+        PAGES += [("/%s/" % s, "0.3", "monthly", s),
+                  ("/en/%s/" % s, "0.3", "monthly", s),
+                  ("/jp/%s/" % s, "0.3", "monthly", s),
+                  ("/zh/%s/" % s, "0.3", "monthly", s)]
+    else:
+        PAGES += [("/%s/" % s, "0.9", "monthly", s),
+                  ("/en/%s/" % s, "0.8", "monthly", s),
+                  ("/jp/%s/" % s, "0.65", "monthly", s),
+                  ("/zh/%s/" % s, "0.65", "monthly", s)]
 for a in ARTICLES:
     PAGES += [("/insights/%s/" % a, "0.7", "monthly", a),
               ("/en/insights/%s/" % a, "0.65", "monthly", a)]
