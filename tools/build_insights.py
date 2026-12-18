@@ -110,6 +110,7 @@ def idx_body(lang):
 <html lang="{LANG_HTML[lang]}">
 <head>
 <meta charset="utf-8">
+<meta name="naver-site-verification" content="d0d141b1f86071857c2cbe3f3890cc63159cadf2" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{c['title']}</title>
 <meta name="description" content="{E(c['meta'])}">
@@ -247,6 +248,7 @@ def article_page(lang, slug):
 <html lang="{LANG_HTML[lang]}">
 <head>
 <meta charset="utf-8">
+<meta name="naver-site-verification" content="d0d141b1f86071857c2cbe3f3890cc63159cadf2" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(c['title'])}</title>
 <meta name="description" content="{E(c['meta'])}">
