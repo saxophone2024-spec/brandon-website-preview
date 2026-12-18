@@ -414,10 +414,10 @@ EN_HOME = {
         ("Talk &amp; book talk", "60–90 min · solo", "The essay, with optional readings and live performance."),
         ("Lecture concert", "40–60 min · music + talk", "Brain, leadership, wellness — music and commentary."),
         ("Masterclass", "90–180 min · group", "Conservatories, gifted programmes, festivals."),
-        ("Saxophone orchestra", "ensemble · conducted", "Galas and festivals with the ensemble he founded."),
+        ("Brandon Saxophone Orchestra &amp; Quartet", "ensemble · quartet", "Galas and festivals with the orchestra he founded and conducts, and the Brandon Quartet with jazz trio."),
+        ("Brandon Quartet", "saxophone + jazz trio", "Classical saxophone with piano, double bass and drums. Seoul Arts Center IBK Chamber Hall and Lotte Concert Hall; EP Winter Serenade."),
         ("Breath &amp; meditation concert", "50–60 min · saxophone + handpan", "A guided meditation concert — the audience breathes along."),
         ("Kids classic", "~45 min · all ages", "A saxophone musical for children, with the audience joining in."),
-        ("Brandon Quartet", "saxophone + jazz trio", "Classical saxophone with piano, double bass and drums. Seoul Arts Center IBK Chamber Hall and Lotte Concert Hall; EP Winter Serenade."),
     ],
     "links": [
         ("vip-dinner", "VIP dinners &amp; private concerts", "Twenty to sixty minutes, around the table."),
