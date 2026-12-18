@@ -417,6 +417,7 @@ EN_HOME = {
         ("Saxophone orchestra", "ensemble · conducted", "Galas and festivals with the ensemble he founded."),
         ("Breath &amp; meditation concert", "50–60 min · saxophone + handpan", "A guided meditation concert — the audience breathes along."),
         ("Kids classic", "~45 min · all ages", "A saxophone musical for children, with the audience joining in."),
+        ("Brandon Quartet", "saxophone + jazz trio", "Classical saxophone with piano, double bass and drums. Seoul Arts Center IBK Chamber Hall and Lotte Concert Hall; EP Winter Serenade."),
     ],
     "links": [
         ("vip-dinner", "VIP dinners &amp; private concerts", "Twenty to sixty minutes, around the table."),
